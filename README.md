@@ -1,4 +1,4 @@
-# vcssw
+# Version Control Switcher (vcssw)
 
 A CLI tool to manage multiple Git/Azure DevOps identities and contexts.
 
