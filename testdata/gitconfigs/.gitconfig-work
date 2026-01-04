@@ -1,0 +1,6 @@
+[user]
+	name = Work User
+	email = work@company.com
+
+[core]
+	sshCommand = ssh -i ~/.ssh/work_key

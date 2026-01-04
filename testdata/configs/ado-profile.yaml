@@ -1,0 +1,14 @@
+profiles:
+  work:
+    description: "Work Profile"
+    ado:
+      tenant_id: "test-tenant-123"
+      organizations:
+        - "https://dev.azure.com/testorg"
+    user:
+      name: "Work User"
+      email: "work@example.com"
+    git_config:
+      core.sshCommand: "ssh -i ~/.ssh/work_key"
+auto_switch:
+  "/home/user/work/**": "work"

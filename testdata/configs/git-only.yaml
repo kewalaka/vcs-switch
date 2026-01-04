@@ -1,0 +1,10 @@
+profiles:
+  personal:
+    description: "Personal Git Profile"
+    user:
+      name: "Personal User"
+      email: "personal@example.com"
+    git_config:
+      core.sshCommand: "ssh -i ~/.ssh/personal_key"
+auto_switch:
+  "/home/user/personal/**": "personal"

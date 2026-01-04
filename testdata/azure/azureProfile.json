@@ -1,0 +1,70 @@
+{
+  "subscriptions": [
+    {
+      "id": "sub-1",
+      "name": "Work Subscription 1",
+      "state": "Enabled",
+      "user": {
+        "name": "test.user@work.com",
+        "type": "user"
+      },
+      "tenantId": "tenant-work-123",
+      "environmentName": "AzureCloud"
+    },
+    {
+      "id": "sub-2",
+      "name": "Work Subscription 2",
+      "state": "Enabled",
+      "user": {
+        "name": "test.user@work.com",
+        "type": "user"
+      },
+      "tenantId": "tenant-work-123",
+      "environmentName": "AzureCloud"
+    },
+    {
+      "id": "sub-3",
+      "name": "Personal Subscription",
+      "state": "Enabled",
+      "user": {
+        "name": "test.user@personal.com",
+        "type": "user"
+      },
+      "tenantId": "tenant-personal-456",
+      "environmentName": "AzureCloud"
+    },
+    {
+      "id": "sub-4",
+      "name": "Partner Tenant Sub 1",
+      "state": "Enabled",
+      "user": {
+        "name": "contractor@example.com",
+        "type": "user"
+      },
+      "tenantId": "tenant-partner-aaa",
+      "environmentName": "AzureCloud"
+    },
+    {
+      "id": "sub-5",
+      "name": "Partner Tenant Sub 2",
+      "state": "Enabled",
+      "user": {
+        "name": "contractor@example.com",
+        "type": "user"
+      },
+      "tenantId": "tenant-partner-aaa",
+      "environmentName": "AzureCloud"
+    },
+    {
+      "id": "sub-6",
+      "name": "Client Tenant Sub",
+      "state": "Enabled",
+      "user": {
+        "name": "contractor@example.com",
+        "type": "user"
+      },
+      "tenantId": "tenant-client-bbb",
+      "environmentName": "AzureCloud"
+    }
+  ]
+}

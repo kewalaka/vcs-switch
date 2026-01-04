@@ -1,0 +1,9 @@
+[user]
+	name = Test User
+	email = test@example.com
+
+[includeIf "gitdir:~/work/"]
+	path = .gitconfig-work
+
+[includeIf "gitdir:~/personal/"]
+	path = .gitconfig-personal
