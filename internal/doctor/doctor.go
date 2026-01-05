@@ -69,7 +69,7 @@ func (d *Doctor) checkCredentialHelper(ctx context.Context) CheckResult {
 
 	found := false
 	for _, h := range helpers {
-		if h == "osxkeychain" {
+		if h == "manager" || h == "git-credential-manager" {
 			found = true
 			break
 		}
@@ -77,11 +77,11 @@ func (d *Doctor) checkCredentialHelper(ctx context.Context) CheckResult {
 
 	if found {
 		res.Passed = true
-		res.Message = "Configured (osxkeychain)"
+		res.Message = "Configured (manager)"
 	} else {
 		res.Passed = false
-		res.Message = fmt.Sprintf("osxkeychain not found (current: %v)", helpers)
-		res.FixCmd = "git config --global --replace-all credential.helper osxkeychain"
+		res.Message = fmt.Sprintf("Git Credential Manager not found (current: %v)", helpers)
+		res.FixCmd = "git config --global --replace-all credential.helper manager"
 	}
 
 	return res

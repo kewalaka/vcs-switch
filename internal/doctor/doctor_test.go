@@ -36,7 +36,7 @@ func (m *MockGitClient) ListGPGKeys(ctx context.Context) ([]git.GPGKey, error) {
 	return []git.GPGKey{{ID: "12345", Email: "test@example.com"}}, nil
 }
 func (m *MockGitClient) GetGlobalCredentialHelper(ctx context.Context) ([]string, error) {
-	return []string{"osxkeychain"}, nil
+	return []string{"manager"}, nil
 }
 
 func TestDoctor_CheckAll(t *testing.T) {
